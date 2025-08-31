@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FAB35EFE2E64B2850094D359 /* AIImageGenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35EFD2E64B2850094D359 /* AIImageGenApp.swift */; };
+		FAB35F002E64B2850094D359 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35EFF2E64B2850094D359 /* ContentView.swift */; };
+		FAB35F022E64B2870094D359 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAB35F012E64B2870094D359 /* Assets.xcassets */; };
+		FAB35F052E64B2870094D359 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FAB35F042E64B2870094D359 /* Preview Assets.xcassets */; };
+		FAB35F102E64B2870094D359 /* AIImageGenTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F0F2E64B2870094D359 /* AIImageGenTests.swift */; };
+		FAB35F1A2E64B2870094D359 /* AIImageGenUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F192E64B2870094D359 /* AIImageGenUITests.swift */; };
+		FAB35F1C2E64B2870094D359 /* AIImageGenUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F1B2E64B2870094D359 /* AIImageGenUITestsLaunchTests.swift */; };
+		FAB35F2A2E64DB4E0094D359 /* SideBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F292E64DB4E0094D359 /* SideBar.swift */; };
+		FAB35F2C2E64DB690094D359 /* MainContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F2B2E64DB690094D359 /* MainContent.swift */; };
+		FAB35F2E2E64DBF40094D359 /* ToolBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F2D2E64DBF40094D359 /* ToolBar.swift */; };
+		FAB35F302E64DC020094D359 /* Styles.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAB35F2F2E64DC020094D359 /* Styles.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		FAB35F0C2E64B2870094D359 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAB35EF22E64B2850094D359 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAB35EF92E64B2850094D359;
+			remoteInfo = AIImageGen;
+		};
+		FAB35F162E64B2870094D359 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FAB35EF22E64B2850094D359 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAB35EF92E64B2850094D359;
+			remoteInfo = AIImageGen;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		FAB35EFA2E64B2850094D359 /* AIImageGen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIImageGen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAB35EFD2E64B2850094D359 /* AIImageGenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIImageGenApp.swift; sourceTree = "<group>"; };
+		FAB35EFF2E64B2850094D359 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		FAB35F012E64B2870094D359 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FAB35F042E64B2870094D359 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		FAB35F062E64B2870094D359 /* AIImageGen.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AIImageGen.entitlements; sourceTree = "<group>"; };
+		FAB35F0B2E64B2870094D359 /* AIImageGenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIImageGenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAB35F0F2E64B2870094D359 /* AIImageGenTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIImageGenTests.swift; sourceTree = "<group>"; };
+		FAB35F152E64B2870094D359 /* AIImageGenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AIImageGenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAB35F192E64B2870094D359 /* AIImageGenUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIImageGenUITests.swift; sourceTree = "<group>"; };
+		FAB35F1B2E64B2870094D359 /* AIImageGenUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIImageGenUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		FAB35F292E64DB4E0094D359 /* SideBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SideBar.swift; sourceTree = "<group>"; };
+		FAB35F2B2E64DB690094D359 /* MainContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainContent.swift; sourceTree = "<group>"; };
+		FAB35F2D2E64DBF40094D359 /* ToolBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolBar.swift; sourceTree = "<group>"; };
+		FAB35F2F2E64DC020094D359 /* Styles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Styles.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FAB35EF72E64B2850094D359 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB35F082E64B2870094D359 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB35F122E64B2870094D359 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FAB35EF12E64B2850094D359 = {
+			isa = PBXGroup;
+			children = (
+				FAB35F282E64DAE60094D359 /* Screens */,
+				FAB35EFC2E64B2850094D359 /* AIImageGen */,
+				FAB35F0E2E64B2870094D359 /* AIImageGenTests */,
+				FAB35F182E64B2870094D359 /* AIImageGenUITests */,
+				FAB35EFB2E64B2850094D359 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FAB35EFB2E64B2850094D359 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FAB35EFA2E64B2850094D359 /* AIImageGen.app */,
+				FAB35F0B2E64B2870094D359 /* AIImageGenTests.xctest */,
+				FAB35F152E64B2870094D359 /* AIImageGenUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FAB35EFC2E64B2850094D359 /* AIImageGen */ = {
+			isa = PBXGroup;
+			children = (
+				FAB35EFD2E64B2850094D359 /* AIImageGenApp.swift */,
+				FAB35EFF2E64B2850094D359 /* ContentView.swift */,
+				FAB35F012E64B2870094D359 /* Assets.xcassets */,
+				FAB35F062E64B2870094D359 /* AIImageGen.entitlements */,
+				FAB35F032E64B2870094D359 /* Preview Content */,
+			);
+			path = AIImageGen;
+			sourceTree = "<group>";
+		};
+		FAB35F032E64B2870094D359 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				FAB35F042E64B2870094D359 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		FAB35F0E2E64B2870094D359 /* AIImageGenTests */ = {
+			isa = PBXGroup;
+			children = (
+				FAB35F0F2E64B2870094D359 /* AIImageGenTests.swift */,
+			);
+			path = AIImageGenTests;
+			sourceTree = "<group>";
+		};
+		FAB35F182E64B2870094D359 /* AIImageGenUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FAB35F192E64B2870094D359 /* AIImageGenUITests.swift */,
+				FAB35F1B2E64B2870094D359 /* AIImageGenUITestsLaunchTests.swift */,
+			);
+			path = AIImageGenUITests;
+			sourceTree = "<group>";
+		};
+		FAB35F282E64DAE60094D359 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				FAB35F292E64DB4E0094D359 /* SideBar.swift */,
+				FAB35F2B2E64DB690094D359 /* MainContent.swift */,
+				FAB35F2D2E64DBF40094D359 /* ToolBar.swift */,
+				FAB35F2F2E64DC020094D359 /* Styles.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FAB35EF92E64B2850094D359 /* AIImageGen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAB35F1F2E64B2870094D359 /* Build configuration list for PBXNativeTarget "AIImageGen" */;
+			buildPhases = (
+				FAB35EF62E64B2850094D359 /* Sources */,
+				FAB35EF72E64B2850094D359 /* Frameworks */,
+				FAB35EF82E64B2850094D359 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AIImageGen;
+			productName = AIImageGen;
+			productReference = FAB35EFA2E64B2850094D359 /* AIImageGen.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FAB35F0A2E64B2870094D359 /* AIImageGenTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAB35F222E64B2870094D359 /* Build configuration list for PBXNativeTarget "AIImageGenTests" */;
+			buildPhases = (
+				FAB35F072E64B2870094D359 /* Sources */,
+				FAB35F082E64B2870094D359 /* Frameworks */,
+				FAB35F092E64B2870094D359 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAB35F0D2E64B2870094D359 /* PBXTargetDependency */,
+			);
+			name = AIImageGenTests;
+			productName = AIImageGenTests;
+			productReference = FAB35F0B2E64B2870094D359 /* AIImageGenTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FAB35F142E64B2870094D359 /* AIImageGenUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAB35F252E64B2870094D359 /* Build configuration list for PBXNativeTarget "AIImageGenUITests" */;
+			buildPhases = (
+				FAB35F112E64B2870094D359 /* Sources */,
+				FAB35F122E64B2870094D359 /* Frameworks */,
+				FAB35F132E64B2870094D359 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FAB35F172E64B2870094D359 /* PBXTargetDependency */,
+			);
+			name = AIImageGenUITests;
+			productName = AIImageGenUITests;
+			productReference = FAB35F152E64B2870094D359 /* AIImageGenUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FAB35EF22E64B2850094D359 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					FAB35EF92E64B2850094D359 = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					FAB35F0A2E64B2870094D359 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = FAB35EF92E64B2850094D359;
+					};
+					FAB35F142E64B2870094D359 = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = FAB35EF92E64B2850094D359;
+					};
+				};
+			};
+			buildConfigurationList = FAB35EF52E64B2850094D359 /* Build configuration list for PBXProject "AIImageGen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FAB35EF12E64B2850094D359;
+			productRefGroup = FAB35EFB2E64B2850094D359 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FAB35EF92E64B2850094D359 /* AIImageGen */,
+				FAB35F0A2E64B2870094D359 /* AIImageGenTests */,
+				FAB35F142E64B2870094D359 /* AIImageGenUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FAB35EF82E64B2850094D359 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB35F052E64B2870094D359 /* Preview Assets.xcassets in Resources */,
+				FAB35F022E64B2870094D359 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB35F092E64B2870094D359 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB35F132E64B2870094D359 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FAB35EF62E64B2850094D359 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB35F2C2E64DB690094D359 /* MainContent.swift in Sources */,
+				FAB35F002E64B2850094D359 /* ContentView.swift in Sources */,
+				FAB35F2E2E64DBF40094D359 /* ToolBar.swift in Sources */,
+				FAB35F302E64DC020094D359 /* Styles.swift in Sources */,
+				FAB35EFE2E64B2850094D359 /* AIImageGenApp.swift in Sources */,
+				FAB35F2A2E64DB4E0094D359 /* SideBar.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB35F072E64B2870094D359 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB35F102E64B2870094D359 /* AIImageGenTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB35F112E64B2870094D359 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FAB35F1A2E64B2870094D359 /* AIImageGenUITests.swift in Sources */,
+				FAB35F1C2E64B2870094D359 /* AIImageGenUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FAB35F0D2E64B2870094D359 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAB35EF92E64B2850094D359 /* AIImageGen */;
+			targetProxy = FAB35F0C2E64B2870094D359 /* PBXContainerItemProxy */;
+		};
+		FAB35F172E64B2870094D359 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAB35EF92E64B2850094D359 /* AIImageGen */;
+			targetProxy = FAB35F162E64B2870094D359 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FAB35F1D2E64B2870094D359 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FAB35F1E2E64B2870094D359 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		FAB35F202E64B2870094D359 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AIImageGen/AIImageGen.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AIImageGen/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yes.AIImageGen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FAB35F212E64B2870094D359 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = AIImageGen/AIImageGen.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AIImageGen/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yes.AIImageGen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		FAB35F232E64B2870094D359 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yes.AIImageGenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIImageGen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIImageGen";
+			};
+			name = Debug;
+		};
+		FAB35F242E64B2870094D359 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yes.AIImageGenTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AIImageGen.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AIImageGen";
+			};
+			name = Release;
+		};
+		FAB35F262E64B2870094D359 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yes.AIImageGenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = AIImageGen;
+			};
+			name = Debug;
+		};
+		FAB35F272E64B2870094D359 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yes.AIImageGenUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = AIImageGen;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FAB35EF52E64B2850094D359 /* Build configuration list for PBXProject "AIImageGen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAB35F1D2E64B2870094D359 /* Debug */,
+				FAB35F1E2E64B2870094D359 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAB35F1F2E64B2870094D359 /* Build configuration list for PBXNativeTarget "AIImageGen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAB35F202E64B2870094D359 /* Debug */,
+				FAB35F212E64B2870094D359 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAB35F222E64B2870094D359 /* Build configuration list for PBXNativeTarget "AIImageGenTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAB35F232E64B2870094D359 /* Debug */,
+				FAB35F242E64B2870094D359 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FAB35F252E64B2870094D359 /* Build configuration list for PBXNativeTarget "AIImageGenUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAB35F262E64B2870094D359 /* Debug */,
+				FAB35F272E64B2870094D359 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FAB35EF22E64B2850094D359 /* Project object */;
+}
